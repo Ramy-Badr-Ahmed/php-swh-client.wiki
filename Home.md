@@ -271,7 +271,7 @@ This class reveals information regarding SWH visits on software origins and rela
 >>- `Extends: syncHTTP`
 >>>- `Extends: HTTPClient`
 >>- `$url: <string>` the origin url
->>- `...$options: named parameters` [Configs](https://github.com/dagstuhl-publishing/beta-faircore4eosc/edit/main/app/Modules/SwhApi/README.md#preset-configurations)
+>>- `...$options: named parameters` [Configs](https://github.com/Ramy-Badr-Ahmed/beta-faircore4eosc/blob/my-beta-dagstuhl/app/Modules/SwhApi/README.md#preset-configurations)
 
 | `Issues Tracking` | https://github.com/dagstuhl-publishing/faircore4eosc/issues/14 |
 |-------------------|----------------------------------------------------------------|
@@ -532,7 +532,7 @@ This class deals abstractly with swh objects (`snapshot`, `revision`, `release`,
 >>- `Extends: syncHTTP`
   >>>- `Extends: HTTPClient`
 >>- `$swhid: <string>` <font size='2'>the SWHID</font>
->>- `...$options: named parameters` [Configs](https://github.com/dagstuhl-publishing/beta-faircore4eosc/edit/main/app/Modules/SwhApi/README.md#preset-configurations)
+>>- `...$options: named parameters` [Configs](https://github.com/Ramy-Badr-Ahmed/beta-faircore4eosc/blob/my-beta-dagstuhl/app/Modules/SwhApi/README.md#preset-configurations)
 >>- `Throws TypeError` <font size='2'>On malformed SwhID</font>
 >>- `Implements SwhNodes`
 
@@ -1497,7 +1497,7 @@ On object instantiation, the given SW origin is processed to:
 >>>- `Extends: HTTPClient`
 >>- `$url: <string>` <font size='2'>the origin url</font>
 >>- `$visitType: <string>` <font size='2'>the origin visit type (optional, can be omitted)</font>
->>- `...$options: named parameters` [Configs](https://github.com/dagstuhl-publishing/beta-faircore4eosc/edit/main/app/Modules/SwhApi/README.md#preset-configurations)
+>>- `...$options: named parameters` [Configs](https://github.com/Ramy-Badr-Ahmed/beta-faircore4eosc/blob/my-beta-dagstuhl/app/Modules/SwhApi/README.md#preset-configurations)
 >>- `Throws Exception|UnhandledMatchError` <font size='2'>(On non-supported visit types | on non-supported repository type) respectively</font> 
 >>- `Implements SwhArchive`
 
