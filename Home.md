@@ -162,7 +162,8 @@ This class reveals information regarding software origins as stored in SWH.
 >>- `Extends: syncHTTP`
 >>>- `Extends: HTTPClient`
 >>- `$url: <string>` the origin url
->>- `...$options: named parameters` [Configs](https://github.com/dagstuhl-publishing/beta-faircore4eosc/edit/main/app/Modules/SwhApi/README.md#preset-configurations)
+>>- `...$options: named parameters` [Configs](https://github.com/Ramy-Badr-Ahmed/beta-faircore4eosc/blob/my-beta-dagstuhl/app/Modules/SwhApi/README.md#preset-configurations)
+
 
 | `Issues Tracking` | https://github.com/dagstuhl-publishing/faircore4eosc/issues/14 |
 |-------------------|----------------------------------------------------------------|
