@@ -5,10 +5,6 @@ This API client/connector has been developed as part of the [FAIR4CoreEOSC proje
 The API is wrapped round the [`Illuminate Http package`](https://packagist.org/packages/illuminate/http) and the [`GuzzleHTTP`](https://docs.guzzlephp.org/en/stable/index.html) library.
 The functionality and use-cases are based upon the Software Heritage workflow provided as the server-side of communications.
 
-| Project Tracking | https://github.com/orgs/dagstuhl-publishing/projects/8 |
-|------------------|--------------------------------------------------------|
-
-
 ## API Principles
 
 - #### As will be explored, the API interacts with the following SWH Merkle DAG (Directed Acyclic Graph) Model:
@@ -164,10 +160,6 @@ This class reveals information regarding software origins as stored in SWH.
 >>- `$url: <string>` the origin url
 >>- `...$options: named parameters` [Configs](https://github.com/Ramy-Badr-Ahmed/beta-faircore4eosc/blob/my-beta-dagstuhl/app/Modules/SwhApi/README.md#preset-configurations)
 
-
-| `Issues Tracking` | https://github.com/dagstuhl-publishing/faircore4eosc/issues/14 |
-|-------------------|----------------------------------------------------------------|
-
 Instantiate an origin object for the desired repository URL:
 
 ```php
@@ -272,9 +264,6 @@ This class reveals information regarding SWH visits on software origins and rela
 >>>- `Extends: HTTPClient`
 >>- `$url: <string>` the origin url
 >>- `...$options: named parameters` [Configs](https://github.com/Ramy-Badr-Ahmed/beta-faircore4eosc/blob/my-beta-dagstuhl/app/Modules/SwhApi/README.md#preset-configurations)
-
-| `Issues Tracking` | https://github.com/dagstuhl-publishing/faircore4eosc/issues/14 |
-|-------------------|----------------------------------------------------------------|
 
 Instantiate a visit object for the desired repository URL:
 
@@ -546,10 +535,6 @@ This class `Implements` the `SwhNodes Interface` which comprises the following f
 | `nodeEdges()`       | builds the entire node edges.                                     |
 | `nodeTargetEdge()`  | retrieves a specific target edge from the node edges set.         |
 | `nodeTraversalTo()` | traverses forwardly to the target node from the initialised node. |
-
-
-| `Issues Tracking` | https://github.com/dagstuhl-publishing/faircore4eosc/issues/164 |
-|-------------------|-----------------------------------------------------------------|
 
 Instantiate a node object for any SWH object (`snapshot`, `revision`, `release`, `directory`, `content`), Examples:
 
@@ -841,9 +826,6 @@ Abstract class usage:
 > GraphHopping::methodName();     // methodName() is prepended with the class name and two colons `::` 
 ```
 
-| `Issues Tracking` | https://github.com/dagstuhl-publishing/faircore4eosc/issues/43 |
-|-------------------|----------------------------------------------------------------|
-
 > #### GraphHopping Methods:
 
 - Get all data of a `Snapshot` per its identifier.
@@ -975,9 +957,6 @@ Abstract class usage:
 
 > GraphEdges::methodName();     // methodName() is prepended with the class name and two colons `::` 
 ```
-
-| `Issues Tracking` | https://github.com/dagstuhl-publishing/faircore4eosc/issues/35  |
-|------------------|---|
 
 > #### GraphEdges Methods:
 
@@ -1227,9 +1206,6 @@ Abstract class usage:
 
 > GraphTraversal::methodName();     // methodName() is prepended with the class name and two colons `::` 
 ```
-
-| `Issues Tracking` | https://github.com/dagstuhl-publishing/faircore4eosc/issues/64 |
-|-------------------|----------------------------------------------------------------|
 
 > #### GraphTraversal Methods:
 
@@ -1511,9 +1487,6 @@ This class `Implements` the `SwhArchive Interface` which comprises the following
 | `getLatestArchivalAttempt()` | retrieves the data of the latest archival attempt for a given SW origin.  |
 | `getSnpFromSaveRequest()`    | retrieve the root node (`snapshot`) of a any successful archival attempt. |
 
-
-| `Issues Tracking` | https://github.com/dagstuhl-publishing/faircore4eosc/issues/10 |
-|-------------------|----------------------------------------------------------------|
 
 Instantiate archive objects for desired repositories w/o paths in their URL: 
 
@@ -1947,10 +1920,6 @@ Abstract class usage:
 
 > SwhMetaData::methodName();    // methodName() is prepended with the class name and two colons `::` 
 ```
-
-| `Issues Tracking` | https://github.com/dagstuhl-publishing/faircore4eosc/issues/24 |
-|-------------------|----------------------------------------------------------------|
-
 
 - Get metadata for a given `revision` node by its identifier.
 
